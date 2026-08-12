@@ -31,6 +31,31 @@ Most AI prompts are one-offs you rewrite every time. These are structured skills
 To white-label the set for a client, duplicate the folders and edit the Voice and rules
 block in each skill.
 
+## Example: the lead-qualifier skill in action
+
+**You paste this:**
+
+> New contact form: "Hi, I run a 12-person dental clinic. Our front desk is drowning
+> in appointment calls and we want AI to handle bookings. Hoping to sort this in the
+> next month or two. Budget is flexible if it works. - Dr. Sarah, Practice Owner"
+
+**Claude returns this:**
+
+```
+Tier: Hot  (10/12)
+Why:
+  - Decision maker (practice owner) reaching out directly
+  - Clear, urgent need (front desk overloaded) with a 1-2 month timeline
+  - Budget signaled as flexible if the solution works
+Missing: exact budget range, current phone system / tools in use
+Next step: book a 20-min call this week to scope the booking workflow
+Opener: "Dr. Sarah, sounds like every missed call is a missed patient.
+         Can I show you how a booking assistant would handle your front
+         desk load? I have Thursday or Friday open."
+```
+
+Every skill works this way: clear input, structured output, ready to use.
+
 ## The 20 skills
 
 ### Sales and CRM skills for Claude
