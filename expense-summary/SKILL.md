@@ -21,7 +21,7 @@ A pile of transactions in, a clear categorized summary out.
 ## Output format
 ```
 By category:
-  Category — total (count of items)
+  Category - total (count of items)
 Grand total: amount
 Notable: largest expenses / anything unusual
 Needs review: unclear items

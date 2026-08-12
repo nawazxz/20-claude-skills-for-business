@@ -20,10 +20,10 @@ Pull a week of noise into a report a busy person reads in a minute.
 
 ## Output format
 ```
-Status: On track / At risk / Behind — one-line why
+Status: On track / At risk / Behind - one-line why
 Highlights: what moved forward
 Metrics: number (change vs last week)
-Blockers: issue — what's needed
+Blockers: issue - what's needed
 Next week: top priorities
 ```
 

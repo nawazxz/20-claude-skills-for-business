@@ -23,7 +23,7 @@ A recap someone who missed the meeting could read and be caught up.
 Summary: 2-3 sentences
 Discussion: bullets by topic
 Decisions: what was agreed
-Action items: [ ] task — owner — due date
+Action items: [ ] task - owner - due date
 Open questions: anything unresolved
 ```
 
